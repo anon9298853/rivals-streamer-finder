@@ -1,0 +1,4 @@
+# Marvel Rivals Streamer Finder - Dependencies
+
+# HTTP requests for API calls
+requests>=2.31.0
